@@ -18,7 +18,9 @@
         android:layout_height="wrap_content"
         android:ems="10"
         android:inputType="text"
-        android:text="Enter a item to add" />
+        android:hint="Enter item to add"
+        android:layout_gravity="center_horizontal"
+        android:text="" />
 
     <Button
         android:id="@+id/AddListBtn"
