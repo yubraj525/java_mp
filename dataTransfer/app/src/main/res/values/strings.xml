@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">dataTransfer</string>
+<!--    <string name="app_name">dataTransfer</string>   -->
+    <string-array name="courseList">
+        <item>BCA</item>
+        <item>BIT</item>
+        <item>BHM</item>
+    </string-array>
+</resources>

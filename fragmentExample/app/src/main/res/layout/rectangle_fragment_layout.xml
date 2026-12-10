@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+    <EditText
+        android:id="@+id/editLength"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Enter length of rectangle" />
+
+    <EditText
+        android:id="@+id/editBreadth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Enter breadth of rectangle " />
+
+    <Button
+        android:id="@+id/btnRectCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RectCalculate" />
+    <TextView
+        android:id="@+id/txtRectArea"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="rectArea" />
+</LinearLayout>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">spinner</string>
+    <string name="Name">Name</string>
+    <string name="faculty">Faculty</string>
+    <string name="submit">submit</string>
+
+    <string-array name="facultylist">
+        <item name="Bca">BCA</item>
+        <item name="bit">BIT</item>
+        <item name="BHM">BHM</item>
+        <item name="BIM">BIM</item>
+    </string-array>
+</resources>
